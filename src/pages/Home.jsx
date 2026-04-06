@@ -1,8 +1,11 @@
+import { MdArrowRightAlt } from "react-icons/md";
+import HeroSection from "../components/ui/HeroSection";
+import About from "./About";
 function Home(){
-  return (
-    <div>
-      <h1>Home</h1>
-    </div>
-  )
+  return <>
+  <HeroSection/>
+  <About/>
+  </>
+  
 }
 export default Home;
